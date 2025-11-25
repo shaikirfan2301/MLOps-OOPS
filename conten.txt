@@ -1,0 +1,9 @@
+1.Class and obj 
+2.Class has attribute/data and func or methods
+    >attributes get called itself, method is called manually
+3. Why pyhton is called OOP? - everything in python is an object (data structure, data types)
+4. Advantages of oops:
+    > You can create your own datatype
+    > code reusability
+    > debugging
+    > easy to colab 
